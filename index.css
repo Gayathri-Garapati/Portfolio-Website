@@ -118,7 +118,7 @@ p{
 .Project .p1 img {
     border-radius: 10px;
 }
-.Project .p1{
+.Project .p2{
      width: 50%;
 }
 .gitHubButton{
@@ -178,6 +178,71 @@ footer{
    color: white;
    text-align: center;
    margin-top: 75px;
+}
+
+/* Mobile Version */
+
+@media only screen and (max-width: 768px) {
+.navbar{
+    width: 100%;
+}
+#aboutMeSection{
+    flex-direction: column;
+}
+.aboutP1,.aboutP2{
+     width: 100%;
+}
+.aboutP1{
+    text-align: center;
+}
+.aboutP1 img{
+    border-radius: 10px;
+}
+.aboutP2{
+    padding: 10px;
+    margin-top: 15px;
+    text-align: left;
+}
+
+.skillsDiv{
+    flex-direction: column;
+}
+.skillsList{
+    width: 100%;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+.skillsDiv .p1{
+    width: 100%;
+    background: #F8F5E9;
+    text-align: center;
+    font-size: 25px;
+    font-weight: 700;
+}
+.skillsDiv .p2{
+    width: 100%;
+    font-size: 23px;
+}
+
+.Project{
+    flex-direction: column;
+}
+.Project .p1{
+     width: 100%;
+}
+.Project .p2{
+     width: 100%;
+}
+
+.Contactbuttons{
+    flex-direction: column;
+}
+.contactDivOne{
+    width: 100%;
+}
+.contactDivTwo{
+    width: 100%;
+}
 }
 
 
